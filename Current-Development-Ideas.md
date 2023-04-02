@@ -14,3 +14,4 @@ Ability to look at the discard pile.
 
 ## Ideas Unsure About Developing
 Having multiple players, unsure how to implement this without more learning and information.
+Better understanding to have login and maintain users through pages.
